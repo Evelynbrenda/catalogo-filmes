@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        background-color: #000;
+    }
+
+    body {
+        @apply bg-black text-zinc-100 antialiased;
+        font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    .display-font {
+        font-family: "Bebas Neue", "DM Sans", ui-sans-serif, system-ui, sans-serif;
+        letter-spacing: 0.04em;
+    }
+
+    ::selection {
+        @apply bg-red-600 text-white;
+    }
+}
+
+@layer components {
+    .netflix-shell {
+        @apply min-h-screen bg-black text-zinc-100;
+        background-image:
+            radial-gradient(circle at top, rgba(220, 38, 38, 0.22), transparent 30%),
+            linear-gradient(180deg, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.98));
+    }
+
+    .netflix-panel {
+        @apply rounded-3xl border border-white/10 bg-zinc-950/80 shadow-2xl shadow-black/40 backdrop-blur-sm;
+    }
+
+    .netflix-input {
+        @apply w-full rounded-xl border border-white/15 bg-zinc-900/90 px-4 py-3 text-sm text-white placeholder:text-zinc-500 focus:border-red-500 focus:outline-none focus:ring-2 focus:ring-red-500/40;
+    }
+}
